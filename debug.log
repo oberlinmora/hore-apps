@@ -1,0 +1,5 @@
+[1025/082440.453:ERROR:registration_protocol_win.cc(107)] CreateFile: The system cannot find the file specified. (0x2)
+[1025/082440.861:ERROR:registration_protocol_win.cc(107)] CreateFile: The system cannot find the file specified. (0x2)
+[1025/082529.311:ERROR:crashpad_client_win.cc(186)] crash server did not respond, self-terminating
+[1225/230434.215:ERROR:registration_protocol_win.cc(107)] CreateFile: The system cannot find the file specified. (0x2)
+[1225/230434.664:ERROR:registration_protocol_win.cc(107)] CreateFile: The system cannot find the file specified. (0x2)

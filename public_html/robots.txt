@@ -1,0 +1,4 @@
+# Developed by [RND](https://rndio.my.id).
+
+User-agent: *
+Disallow: /
